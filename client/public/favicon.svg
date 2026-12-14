@@ -1,0 +1,33 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#192A3E" />
+      <stop offset="100%" stop-color="#101B2D" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="7" y1="7" x2="19" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EE5A7" />
+      <stop offset="100%" stop-color="#21C58E" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="13" y1="13" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#65A9FF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="12" y1="12" x2="20" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="url(#bgGrad)" stroke="#293B50" stroke-width="1.2" />
+  <path
+    d="M7 19.5V9.5C7 8.11929 8.11929 7 9.5 7H19.5L15.2 11.3H11.3V15.2L7 19.5Z"
+    fill="url(#greenGrad)"
+  />
+  <path
+    d="M25 12.5V22.5C25 23.8807 23.8807 25 22.5 25H12.5L16.8 20.7H20.7V16.8L25 12.5Z"
+    fill="url(#blueGrad)"
+  />
+  <path
+    d="M16 12.6L19.4 16L16 19.4L12.6 16L16 12.6Z"
+    fill="url(#violetGrad)"
+  />
+</svg>
